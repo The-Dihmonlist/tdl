@@ -22,5 +22,10 @@
     ],
     "verifier": "Auzenthic",
     "verification": "https://youtu.be/XxjniH2jt1k?si=fkQlOsfL0gjcWDA0",
-    "records": []
+    "records": [{
+                     "user": "iandore",
+                    "link": "https://youtu.be/88-HXXXuo0w?si=bMNFj75oKGPS6Oa1",
+                    "percent": 100,
+                      "hz": 720
+                }]
 }
